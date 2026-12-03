@@ -19,6 +19,6 @@ public partial class MainWindow : Window
     private void OnAdd(object sender, RoutedEventArgs e)
     {
         gundams.Add(new("건탱크", "RX-75-4", "연방군"));
-        GundamGrid.Items.Refresh();
+        GundamGrid.Items.Refresh(); // 이거도 보자
     }
 }
